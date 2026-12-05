@@ -13,6 +13,7 @@ sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 THRESH = dict(C=25, A=25, S=25, L=70, smA=30, smAHi=50, smR=20, smMLo=30, smMHi=50)
 TOP_N  = 30
 BATCH  = 40
+MIN_SCREENED = 1200  # 取得できた銘柄がこれ未満なら失敗扱い（結果を上書きしない）
 
 # ── ティッカーリスト ────────────────────────────────────────────────
 with open("sp500_tickers.json", encoding="utf-8") as f:
@@ -23,7 +24,11 @@ print(f"対象: {len(TICKERS)} 銘柄")
 # ── M条件 (SPY) ──────────────────────────────────────────────────────
 print("\n[M] SPY データ取得...")
 spy_hist  = yf.download("SPY", period="4mo", progress=False, auto_adjust=True)
-spy_cls   = spy_hist["Close"].values.flatten().astype(float)
+spy_hist  = spy_hist.dropna()   # Yahooの最新日が空欄のことがあるので欠けた行は除く
+if len(spy_hist) < 60:
+    print(f"ERROR: SPYの価格データが不足（{len(spy_hist)}日分）。結果は上書きせず終了します。")
+    sys.exit(2)
+spy_cls  = spy_hist["Close"].values.flatten().astype(float)
 spy_vol   = spy_hist["Volume"].values.flatten().astype(float)
 spy_hi    = spy_hist["High"].values.flatten().astype(float)
 n         = len(spy_cls)
@@ -47,6 +52,7 @@ if _res.exists():
 mkt = dict(
     status=prev_mkt.get("status", "caution"),
     spyPrice=round(float(spy_cur),2),
+    spyDate=spy_hist.index[-1].strftime("%Y-%m-%d"),   # 価格がいつの終値か
     spyChange=round(float((spy_cls[-1]-spy_cls[-2])/spy_cls[-2]*100),2),
     ma60=round(float(ma60),2), aboveMa60=bool(spy_cur>ma60),
     distributionDays=prev_mkt.get("distributionDays", dist_days),
@@ -211,6 +217,9 @@ for batch_start in range(0, len(TICKERS), BATCH):
     print(f"  [{processed:>3}/{len(TICKERS)}]  有効:{len(results):>3}  4点+:{good:>3}  失敗:{len(failed):>3}")
 
 print(f"\n完了: 有効={len(results)}  失敗={len(failed)}")
+if len(results) < MIN_SCREENED:
+    print(f"ERROR: 取得できた銘柄が{len(results)}件（基準{MIN_SCREENED}件未満）。結果は上書きせず終了します。")
+    sys.exit(2)
 
 # ── A条件（年次EPS 3年連続25%以上）を上位候補にだけ実計算 ────────────
 # 全銘柄の決算データを取りに行くと通信が多すぎて何十分もかかるため、

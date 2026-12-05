@@ -38,6 +38,13 @@ python update_html.py
 python -m http.server 5174 --directory . --bind 0.0.0.0
 ```
 
+## クラウド自動スクリーニング（お試し: 2026-12-08〜12-19）
+- Claudeの定期タスクが火〜土の朝8:00(JST)に実行し、screening_results.json と index.html を main へ保存して日本語で通知する
+- REDFORD/Minerviniのポスト取得と市場判定(status・売り抜け日)の更新は手動のまま
+- 取得銘柄が1200未満・SPY価格不足・Checker不足のときは保存しない
+- **12/19に失敗回数と利用枠を確認し、継続/週1回/停止を決める**（12/20以降はスクリーニングを実行しない設定）
+- **手動で実行・編集する前に必ず `git pull`**（クラウド側の保存と食い違わないように）
+
 ## CANSLIM条件
 - C: 四半期EPS成長 ≥25% YoY
 - A: 年次EPS 3年連続 ≥25%（yfinance income_stmt で計算）
