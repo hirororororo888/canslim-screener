@@ -2,6 +2,7 @@
   "market": {
     "status": "caution",
     "spyPrice": 728.08,
+    "spyDate": "2026-12-04",
     "spyChange": -1.5,
     "ma60": 755.47,
     "aboveMa60": false,
@@ -38,7 +39,7 @@
       "salesGrowth": 58.0,
       "opMargin": 23.8,
       "roe": 23.3,
-      "rsScore": 88,
+      "rsScore": 90,
       "fromHigh": 2.0,
       "instPct": 99.4,
       "stage2": true,
@@ -47,10 +48,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +27.0% 売上 +58.0% RS=88 52wH-2.0% OM=23.8% ROE=23.3%",
+      "comment": "EPS +27.0% 売上 +58.0% RS=90 52wH-2.0% OM=23.8% ROE=23.3%",
       "epsAnnual3y": [
         60.0,
         43.1,
@@ -99,7 +99,6 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +5009.0% 売上 +28.2% RS=88 52wH-11.7% OM=10.0% ROE=77.1%",
@@ -143,7 +142,7 @@
       "salesGrowth": 25.3,
       "opMargin": 6.4,
       "roe": 4.8,
-      "rsScore": 95,
+      "rsScore": 96,
       "fromHigh": 7.9,
       "instPct": 93.2,
       "stage2": true,
@@ -152,10 +151,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +1978.5% 売上 +25.3% RS=95 52wH-7.9% OM=6.4% ROE=4.8%",
+      "comment": "EPS +1978.5% 売上 +25.3% RS=96 52wH-7.9% OM=6.4% ROE=4.8%",
       "epsAnnual3y": [
         999,
         null,
@@ -202,7 +200,6 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +902.3% 売上 +51.4% RS=96 52wH-3.6% OM=11.0% ROE=7.3%",
@@ -245,14 +242,13 @@
       "roe": 4.2,
       "rsScore": 96,
       "fromHigh": 8.3,
-      "instPct": 108.6,
+      "instPct": 108.7,
       "stage2": true,
       "avg200": 118.41,
       "avg50": 113.45,
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +301.1% 売上 +118.3% RS=96 52wH-8.3% OM=13.1% ROE=4.2%",
@@ -296,7 +292,7 @@
       "salesGrowth": 25.0,
       "opMargin": 12.1,
       "roe": 14.2,
-      "rsScore": 93,
+      "rsScore": 92,
       "fromHigh": 4.6,
       "instPct": 68.5,
       "stage2": true,
@@ -305,10 +301,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +275.7% 売上 +25.0% RS=93 52wH-4.6% OM=12.1% ROE=14.2%",
+      "comment": "EPS +275.7% 売上 +25.0% RS=92 52wH-4.6% OM=12.1% ROE=14.2%",
       "epsAnnual3y": [
         -20.4,
         19.8,
@@ -355,7 +350,6 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +275.3% 売上 +45.8% RS=78 52wH-12.1% OM=4.4% ROE=31.7%",
@@ -400,7 +394,7 @@
       "salesGrowth": 26.5,
       "opMargin": 8.3,
       "roe": 9.4,
-      "rsScore": 96,
+      "rsScore": 97,
       "fromHigh": 0.6,
       "instPct": 116.4,
       "stage2": true,
@@ -409,10 +403,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +179.1% 売上 +26.5% RS=96 52wH-0.6% OM=8.3% ROE=9.4%",
+      "comment": "EPS +179.1% 売上 +26.5% RS=97 52wH-0.6% OM=8.3% ROE=9.4%",
       "epsAnnual3y": [
         60.0,
         999,
@@ -462,7 +455,6 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +118.4% 売上 +132.9% RS=75 52wH-4.7% OM=6.6% ROE=3.9%",
@@ -505,7 +497,7 @@
       "salesGrowth": 32.0,
       "opMargin": 13.3,
       "roe": 17.6,
-      "rsScore": 87,
+      "rsScore": 90,
       "fromHigh": 4.7,
       "instPct": 81.4,
       "stage2": true,
@@ -514,10 +506,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +117.3% 売上 +32.0% RS=87 52wH-4.7% OM=13.3% ROE=17.6%",
+      "comment": "EPS +117.3% 売上 +32.0% RS=90 52wH-4.7% OM=13.3% ROE=17.6%",
       "epsAnnual3y": [
         -11.1,
         -53.0,
@@ -555,7 +546,7 @@
       "salesGrowth": 42.8,
       "opMargin": 9.0,
       "roe": 14.7,
-      "rsScore": 83,
+      "rsScore": 85,
       "fromHigh": 5.5,
       "instPct": 85.4,
       "stage2": true,
@@ -564,20 +555,17 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +112.6% 売上 +42.8% RS=83 52wH-5.5% OM=9.0% ROE=14.7%",
+      "comment": "EPS +112.6% 売上 +42.8% RS=85 52wH-5.5% OM=9.0% ROE=14.7%",
       "epsAnnual3y": [
         -10.2,
         -31.3,
         -24.3
       ],
-      "checker_verdict": "caution",
-      "checker_gates": "5/6",
-      "checker_failed": [
-        "主導力"
-      ],
+      "checker_verdict": "verified",
+      "checker_gates": "6/6",
+      "checker_failed": [],
       "checker_volRatio": 1.34,
       "checker_atr": 2.1
     },
@@ -607,7 +595,7 @@
       "salesGrowth": 33.3,
       "opMargin": 14.3,
       "roe": 534.4,
-      "rsScore": 71,
+      "rsScore": 74,
       "fromHigh": 12.6,
       "instPct": 87.2,
       "stage2": true,
@@ -616,10 +604,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +112.5% 売上 +33.3% RS=71 52wH-12.6% OM=14.3% ROE=534.4%",
+      "comment": "EPS +112.5% 売上 +33.3% RS=74 52wH-12.6% OM=14.3% ROE=534.4%",
       "epsAnnual3y": [
         113.8,
         87.5,
@@ -661,7 +648,7 @@
       "salesGrowth": 46.3,
       "opMargin": 42.4,
       "roe": 57.0,
-      "rsScore": 86,
+      "rsScore": 87,
       "fromHigh": 11.3,
       "instPct": 94.6,
       "stage2": true,
@@ -670,10 +657,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +97.4% 売上 +46.3% RS=86 52wH-11.3% OM=42.4% ROE=57.0%",
+      "comment": "EPS +97.4% 売上 +46.3% RS=87 52wH-11.3% OM=42.4% ROE=57.0%",
       "epsAnnual3y": [
         72.7,
         109.2,
@@ -713,7 +699,7 @@
       "salesGrowth": 59.1,
       "opMargin": 14.5,
       "roe": 9.9,
-      "rsScore": 76,
+      "rsScore": 82,
       "fromHigh": 1.8,
       "instPct": 108.0,
       "stage2": true,
@@ -722,10 +708,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +92.2% 売上 +59.1% RS=76 52wH-1.8% OM=14.5% ROE=9.9%",
+      "comment": "EPS +92.2% 売上 +59.1% RS=82 52wH-1.8% OM=14.5% ROE=9.9%",
       "epsAnnual3y": [
         -103.6,
         8.0,
@@ -765,7 +750,7 @@
       "salesGrowth": 58.5,
       "opMargin": 43.8,
       "roe": 33.5,
-      "rsScore": 84,
+      "rsScore": 82,
       "fromHigh": 9.8,
       "instPct": 73.2,
       "stage2": true,
@@ -774,10 +759,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +82.9% 売上 +58.5% RS=84 52wH-9.8% OM=43.8% ROE=33.5%",
+      "comment": "EPS +82.9% 売上 +58.5% RS=82 52wH-9.8% OM=43.8% ROE=33.5%",
       "epsAnnual3y": [
         23.3,
         35.6,
@@ -818,7 +802,7 @@
       "salesGrowth": 26.4,
       "opMargin": 3.5,
       "roe": 15.5,
-      "rsScore": 92,
+      "rsScore": 94,
       "fromHigh": 5.2,
       "instPct": 109.9,
       "stage2": true,
@@ -827,10 +811,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +79.3% 売上 +26.4% RS=92 52wH-5.2% OM=3.5% ROE=15.5%",
+      "comment": "EPS +79.3% 売上 +26.4% RS=94 52wH-5.2% OM=3.5% ROE=15.5%",
       "epsAnnual3y": [
         999,
         null,
@@ -870,7 +853,7 @@
       "salesGrowth": 84.8,
       "opMargin": 63.1,
       "roe": 15.0,
-      "rsScore": 70,
+      "rsScore": 79,
       "fromHigh": 12.7,
       "instPct": 86.6,
       "stage2": true,
@@ -879,10 +862,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +79.3% 売上 +84.8% RS=70 52wH-12.7% OM=63.1% ROE=15.0%",
+      "comment": "EPS +79.3% 売上 +84.8% RS=79 52wH-12.7% OM=63.1% ROE=15.0%",
       "epsAnnual3y": [
         32.7,
         38.8,
@@ -923,7 +905,7 @@
       "salesGrowth": 41.9,
       "opMargin": 10.3,
       "roe": 45.1,
-      "rsScore": 82,
+      "rsScore": 81,
       "fromHigh": 1.2,
       "instPct": 99.4,
       "stage2": true,
@@ -932,10 +914,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +55.0% 売上 +41.9% RS=82 52wH-1.2% OM=10.3% ROE=45.1%",
+      "comment": "EPS +55.0% 売上 +41.9% RS=81 52wH-1.2% OM=10.3% ROE=45.1%",
       "epsAnnual3y": [
         4.0,
         14.2,
@@ -975,7 +956,7 @@
       "salesGrowth": 41.3,
       "opMargin": 0.6,
       "roe": -11.4,
-      "rsScore": 86,
+      "rsScore": 87,
       "fromHigh": 9.4,
       "instPct": 126.6,
       "stage2": true,
@@ -984,10 +965,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +47.9% 売上 +41.3% RS=86 52wH-9.4% OM=0.6% ROE=-11.4%",
+      "comment": "EPS +47.9% 売上 +41.3% RS=87 52wH-9.4% OM=0.6% ROE=-11.4%",
       "epsAnnual3y": [
         -1072.6,
         31.4,
@@ -1000,6 +980,108 @@
       ],
       "checker_volRatio": 1.14,
       "checker_atr": 1.8
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks, Inc.",
+      "sector": "Technology",
+      "price": 466.61,
+      "mktCap": 383086788608.0,
+      "score": 5,
+      "smart_score": 3,
+      "combined_score": 8,
+      "C": true,
+      "A": false,
+      "S": true,
+      "N": true,
+      "L": true,
+      "I": "Accumulation",
+      "Ipass": true,
+      "M": false,
+      "smart_S": true,
+      "smart_M": false,
+      "smart_A": true,
+      "smart_R": false,
+      "smart_T": true,
+      "epsGrowth": 44.3,
+      "salesGrowth": 39.2,
+      "opMargin": 4.9,
+      "roe": 2.4,
+      "rsScore": 98,
+      "fromHigh": 1.6,
+      "instPct": 84.4,
+      "stage2": true,
+      "avg200": 290.36,
+      "avg50": 369.31,
+      "smart_excl": [],
+      "excluded": false,
+      "canslim_excl": [
+        "除外③売抜け日6回超"
+      ],
+      "comment": "EPS +44.3% 売上 +39.2% RS=98 52wH-1.6% OM=4.9% ROE=2.4%",
+      "epsAnnual3y": [
+        -75.0,
+        -56.0,
+        468.8
+      ],
+      "checker_verdict": "verified",
+      "checker_gates": "5/6",
+      "checker_failed": [
+        "適正位置"
+      ],
+      "checker_volRatio": 1.57,
+      "checker_atr": 4.4
+    },
+    {
+      "ticker": "WELL",
+      "name": "Welltower Inc.",
+      "sector": "Real Estate",
+      "price": 254.11,
+      "mktCap": 186417594368.0,
+      "score": 5,
+      "smart_score": 3,
+      "combined_score": 8,
+      "C": true,
+      "A": false,
+      "S": true,
+      "N": true,
+      "L": true,
+      "I": "Accumulation",
+      "Ipass": true,
+      "M": false,
+      "smart_S": true,
+      "smart_M": false,
+      "smart_A": true,
+      "smart_R": false,
+      "smart_T": true,
+      "epsGrowth": 41.4,
+      "salesGrowth": 38.4,
+      "opMargin": 7.2,
+      "roe": 3.9,
+      "rsScore": 70,
+      "fromHigh": 0.4,
+      "instPct": 100.1,
+      "stage2": true,
+      "avg200": 224.47,
+      "avg50": 237.54,
+      "smart_excl": [],
+      "excluded": false,
+      "canslim_excl": [
+        "除外③売抜け日6回超"
+      ],
+      "comment": "EPS +41.4% 売上 +38.4% RS=70 52wH-0.4% OM=7.2% ROE=3.9%",
+      "epsAnnual3y": [
+        -11.5,
+        137.9,
+        120.0
+      ],
+      "checker_verdict": "caution",
+      "checker_gates": "5/6",
+      "checker_failed": [
+        "主導力"
+      ],
+      "checker_volRatio": 1.16,
+      "checker_atr": 1.6
     },
     {
       "ticker": "TRGP",
@@ -1027,7 +1109,7 @@
       "salesGrowth": 34.9,
       "opMargin": 22.5,
       "roe": 73.4,
-      "rsScore": 89,
+      "rsScore": 92,
       "fromHigh": 1.4,
       "instPct": 97.7,
       "stage2": true,
@@ -1036,10 +1118,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +37.6% 売上 +34.9% RS=89 52wH-1.4% OM=22.5% ROE=73.4%",
+      "comment": "EPS +37.6% 売上 +34.9% RS=92 52wH-1.4% OM=22.5% ROE=73.4%",
       "epsAnnual3y": [
         46.9,
         60.5,
@@ -1077,7 +1158,7 @@
       "salesGrowth": 36.3,
       "opMargin": 30.4,
       "roe": 14.9,
-      "rsScore": 85,
+      "rsScore": 89,
       "fromHigh": 0.4,
       "instPct": 92.3,
       "stage2": true,
@@ -1086,10 +1167,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +33.5% 売上 +36.3% RS=85 52wH-0.4% OM=30.4% ROE=14.9%",
+      "comment": "EPS +33.5% 売上 +36.3% RS=89 52wH-0.4% OM=30.4% ROE=14.9%",
       "epsAnnual3y": [
         8.2,
         10.3,
@@ -1104,16 +1184,16 @@
       "checker_atr": 2.2
     },
     {
-      "ticker": "KRYS",
-      "name": "Krystal Biotech, Inc.",
-      "sector": "Healthcare",
-      "price": 362.18,
-      "mktCap": 10732650496.0,
+      "ticker": "KDP",
+      "name": "Keurig Dr Pepper Inc.",
+      "sector": "Consumer Defensive",
+      "price": 35.16,
+      "mktCap": 50194944000.0,
       "score": 5,
       "smart_score": 3,
       "combined_score": 8,
-      "C": false,
-      "A": true,
+      "C": true,
+      "A": false,
       "S": true,
       "N": true,
       "L": true,
@@ -1121,39 +1201,39 @@
       "Ipass": true,
       "M": false,
       "smart_S": true,
-      "smart_M": true,
-      "smart_A": false,
+      "smart_M": false,
+      "smart_A": true,
       "smart_R": false,
       "smart_T": true,
-      "epsGrowth": -20.5,
-      "salesGrowth": 30.2,
-      "opMargin": 48.4,
-      "roe": 17.5,
-      "rsScore": 83,
-      "fromHigh": 5.3,
-      "instPct": 100.9,
+      "epsGrowth": 33.2,
+      "salesGrowth": 70.6,
+      "opMargin": 18.3,
+      "roe": 6.0,
+      "rsScore": 71,
+      "fromHigh": 8.2,
+      "instPct": 105.4,
       "stage2": true,
-      "avg200": 313.29,
-      "avg50": 323.47,
+      "avg200": 30.87,
+      "avg50": 34.22,
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS -20.5% 売上 +30.2% RS=83 52wH-5.3% OM=48.4% ROE=17.5%",
+      "comment": "EPS +33.2% 売上 +70.6% RS=71 52wH-8.2% OM=18.3% ROE=6.0%",
       "epsAnnual3y": [
-        128.0,
-        669.2,
-        999
+        45.7,
+        -32.3,
+        53.5
       ],
-      "checker_verdict": "verified",
-      "checker_gates": "5/6",
+      "checker_verdict": "caution",
+      "checker_gates": "4/6",
       "checker_failed": [
-        "出来高"
+        "トレンド",
+        "高値圏"
       ],
-      "checker_volRatio": 0.75,
-      "checker_atr": 2.8
+      "checker_volRatio": 1.12,
+      "checker_atr": 2.2
     },
     {
       "ticker": "KSS",
@@ -1181,19 +1261,18 @@
       "salesGrowth": 1.8,
       "opMargin": 4.4,
       "roe": 12.4,
-      "rsScore": 90,
+      "rsScore": 92,
       "fromHigh": 7.0,
-      "instPct": 111.9,
+      "instPct": 114.3,
       "stage2": true,
       "avg200": 17.72,
       "avg50": 22.73,
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +3075.0% 売上 +1.8% RS=90 52wH-7.0% OM=4.4% ROE=12.4%",
+      "comment": "EPS +3075.0% 売上 +1.8% RS=92 52wH-7.0% OM=4.4% ROE=12.4%",
       "epsAnnual3y": [
         142.9,
         -65.6,
@@ -1233,7 +1312,7 @@
       "salesGrowth": 1.9,
       "opMargin": 9.7,
       "roe": 4.9,
-      "rsScore": 89,
+      "rsScore": 90,
       "fromHigh": 0.5,
       "instPct": 110.4,
       "stage2": true,
@@ -1242,10 +1321,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +2993.0% 売上 +1.9% RS=89 52wH-0.5% OM=9.7% ROE=4.9%",
+      "comment": "EPS +2993.0% 売上 +1.9% RS=90 52wH-0.5% OM=9.7% ROE=4.9%",
       "epsAnnual3y": [
         -71.4,
         -84.9,
@@ -1283,7 +1361,7 @@
       "salesGrowth": 10.3,
       "opMargin": 36.6,
       "roe": null,
-      "rsScore": 74,
+      "rsScore": 76,
       "fromHigh": 4.4,
       "instPct": 77.6,
       "stage2": true,
@@ -1292,10 +1370,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +2167.7% 売上 +10.3% RS=74 52wH-4.4% OM=36.6% ROE=None%",
+      "comment": "EPS +2167.7% 売上 +10.3% RS=76 52wH-4.4% OM=36.6% ROE=None%",
       "epsAnnual3y": [
         -0.8,
         -12.1,
@@ -1335,7 +1412,7 @@
       "salesGrowth": -1.0,
       "opMargin": 9.2,
       "roe": -2.3,
-      "rsScore": 88,
+      "rsScore": 84,
       "fromHigh": 2.9,
       "instPct": 113.7,
       "stage2": true,
@@ -1344,18 +1421,19 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +1361.9% 売上 -1.0% RS=88 52wH-2.9% OM=9.2% ROE=-2.3%",
+      "comment": "EPS +1361.9% 売上 -1.0% RS=84 52wH-2.9% OM=9.2% ROE=-2.3%",
       "epsAnnual3y": [
         -95.1,
         -1.9,
         255.1
       ],
-      "checker_verdict": "verified",
-      "checker_gates": "6/6",
-      "checker_failed": [],
+      "checker_verdict": "caution",
+      "checker_gates": "5/6",
+      "checker_failed": [
+        "主導力"
+      ],
       "checker_volRatio": 1.66,
       "checker_atr": 3.8
     },
@@ -1385,7 +1463,7 @@
       "salesGrowth": 8.6,
       "opMargin": 3.6,
       "roe": 11.9,
-      "rsScore": 90,
+      "rsScore": 92,
       "fromHigh": 10.6,
       "instPct": 106.9,
       "stage2": true,
@@ -1394,10 +1472,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +1043.4% 売上 +8.6% RS=90 52wH-10.6% OM=3.6% ROE=11.9%",
+      "comment": "EPS +1043.4% 売上 +8.6% RS=92 52wH-10.6% OM=3.6% ROE=11.9%",
       "epsAnnual3y": [
         208.6,
         -14.6,
@@ -1437,7 +1514,7 @@
       "salesGrowth": 21.5,
       "opMargin": 13.0,
       "roe": 35.9,
-      "rsScore": 85,
+      "rsScore": 88,
       "fromHigh": 13.7,
       "instPct": 96.0,
       "stage2": true,
@@ -1446,10 +1523,9 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
-        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
-      "comment": "EPS +665.1% 売上 +21.5% RS=85 52wH-13.7% OM=13.0% ROE=35.9%",
+      "comment": "EPS +665.1% 売上 +21.5% RS=88 52wH-13.7% OM=13.0% ROE=35.9%",
       "epsAnnual3y": [
         999,
         null,
@@ -1462,116 +1538,12 @@
       ],
       "checker_volRatio": 1.16,
       "checker_atr": 3.3
-    },
-    {
-      "ticker": "CNO",
-      "name": "CNO Financial Group, Inc.",
-      "sector": "Financial Services",
-      "price": 55.68,
-      "mktCap": 5086332416.0,
-      "score": 4,
-      "smart_score": 1,
-      "combined_score": 5,
-      "C": true,
-      "A": false,
-      "S": false,
-      "N": true,
-      "L": true,
-      "I": "Accumulation",
-      "Ipass": true,
-      "M": false,
-      "smart_S": false,
-      "smart_M": false,
-      "smart_A": false,
-      "smart_R": false,
-      "smart_T": true,
-      "epsGrowth": 597.4,
-      "salesGrowth": -8.6,
-      "opMargin": 16.9,
-      "roe": 16.9,
-      "rsScore": 71,
-      "fromHigh": 5.9,
-      "instPct": 98.9,
-      "stage2": true,
-      "avg200": 50.16,
-      "avg50": 55.25,
-      "smart_excl": [],
-      "excluded": false,
-      "canslim_excl": [
-        "除外②市場Correction",
-        "除外③売抜け日6回超"
-      ],
-      "comment": "EPS +597.4% 売上 -8.6% RS=71 52wH-5.9% OM=16.9% ROE=16.9%",
-      "epsAnnual3y": [
-        -38.5,
-        55.8,
-        -28.8
-      ],
-      "checker_verdict": "caution",
-      "checker_gates": "5/6",
-      "checker_failed": [
-        "トレンド"
-      ],
-      "checker_volRatio": 1.53,
-      "checker_atr": 1.6
-    },
-    {
-      "ticker": "CRL",
-      "name": "Charles River Laboratories International, Inc.",
-      "sector": "Healthcare",
-      "price": 363.49,
-      "mktCap": 17417519104.0,
-      "score": 4,
-      "smart_score": 1,
-      "combined_score": 5,
-      "C": true,
-      "A": false,
-      "S": false,
-      "N": true,
-      "L": true,
-      "I": "Accumulation",
-      "Ipass": true,
-      "M": false,
-      "smart_S": false,
-      "smart_M": false,
-      "smart_A": false,
-      "smart_R": false,
-      "smart_T": true,
-      "epsGrowth": 512.0,
-      "salesGrowth": -2.2,
-      "opMargin": 14.3,
-      "roe": 1.3,
-      "rsScore": 96,
-      "fromHigh": 4.3,
-      "instPct": 114.3,
-      "stage2": true,
-      "avg200": 237.87,
-      "avg50": 326.69,
-      "smart_excl": [],
-      "excluded": false,
-      "canslim_excl": [
-        "除外②市場Correction",
-        "除外③売抜け日6回超"
-      ],
-      "comment": "EPS +512.0% 売上 -2.2% RS=96 52wH-4.3% OM=14.3% ROE=1.3%",
-      "epsAnnual3y": [
-        -1555.0,
-        -97.8,
-        -2.7
-      ],
-      "checker_verdict": "verified",
-      "checker_gates": "5/6",
-      "checker_failed": [
-        "出来高"
-      ],
-      "checker_volRatio": 0.76,
-      "checker_atr": 3.3
     }
   ],
   "meta": {
-    "updatedAt": "2026-12-05T02:25:03.640811+00:00",
-    "screened": 1476,
-    "failed": 43,
+    "updatedAt": "2026-12-05T09:16:04.239817+00:00",
+    "screened": 1477,
+    "failed": 42,
     "universe": "S&P500+Nasdaq100",
     "totalUniverse": 1519,
     "sources": [
@@ -1583,11 +1555,11 @@
     "marketExcl": [
       "除外③売抜け日6回超"
     ],
-    "marketNote": "market=caution(REDFORD 12/4 Trend uncertain), DD=9",
-    "checkerRun": "2026-12-05T02:25:49.112678+00:00",
+    "marketNote": "market=caution, DD=9（REDFORD確認で更新）",
+    "checkerRun": "2026-12-05T09:16:06.908336+00:00",
     "checkerStats": {
-      "verified": 17,
-      "caution": 11,
+      "verified": 16,
+      "caution": 12,
       "reject": 2
     }
   }
