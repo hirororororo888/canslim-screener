@@ -61,6 +61,18 @@
     "alerted_stop_loss": false,
     "alerted_take_profit": false
   },
+  "LLY": {
+    "pivot": 1475.25,
+    "alerted": false
+  },
+  "TTC": {
+    "pivot": 110.87,
+    "alerted": false
+  },
+  "CBOE": {
+    "pivot": 378.83,
+    "alerted": false
+  },
   "_market": {
     "dd_level": {
       "S&P500": 9,
