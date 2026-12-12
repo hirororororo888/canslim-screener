@@ -389,5 +389,70 @@
     "equity_low": 40,
     "equity_high": 60,
     "note": "Trend uncertain継続、売り抜け日5/6にさらに悪化（9/12時点は4/5）。Put/Call 0.83→0.86に悪化（中立〜弱気ゾーン）。エントリー突破銘柄SUN・CNC・FMAO登場、接近銘柄13銘柄（9/12の16銘柄から減少）。10年債利回りが一時5%超・原油高が株式市場への逆風。REDFORDは9/15〜18離島旅行中だが朝のトレンドレポートは通常配信を継続"
+  },
+  {
+    "report_no": "2499",
+    "date": "2026-12-08",
+    "trend": "uncertain",
+    "trend_score": 0,
+    "trend_label": "Trend Uncertain",
+    "dd_sp500": null,
+    "dd_nasdaq": null,
+    "put_call": 0.91,
+    "equity_low": 20,
+    "equity_high": 40,
+    "note": "12/8、トレンドは判定不能のまま。同日の解説(REPORTS-2499): 前夜のNYSEは『あらゆる面で惨憺たる状況』。ナスダック-1.49%(23,826)、S&P500-1.02%(7,222)、NYSE総合は50日線を再び割り、ダウは200日線の支持を失う。ラッセル2000-1.72%。米10年債4.985%へ低下(安全資産へ逃避)。NVDAは財務報告の内部統制不備で四半期報告を延期(-5.72%)、フアンCEOの議会証言が12/10に予定。TSLAとSPCXの合併交渉打ち切り。「見た目よりも、事態は遥に深刻」と警告。"
+  },
+  {
+    "report_no": "2502",
+    "date": "2026-12-09",
+    "trend": "uncertain",
+    "trend_score": 0,
+    "trend_label": "Trend Uncertain",
+    "dd_sp500": null,
+    "dd_nasdaq": null,
+    "put_call": 0.89,
+    "equity_low": 20,
+    "equity_high": 40,
+    "note": "12/9。REPORTS-2503(概況): OpenAI CFOが『Q3売上は前年比140-150%増』とコメントしAI関連のセンチメントがやや落ち着く。ダウ+0.63%・S&P500+0.48%・ナスダック+0.84%。ソフトウェアが堅調。REPORTS-2505(解説): ナスダックは2日連続計-3.9%の後に反発したが、10日線・21日線、S&P500は200日線(約7,370)を上抜く必要があり『テクニカル面の課題が残る』。FRB会合(12/9-10)とCPI(12/10)を控える。"
+  },
+  {
+    "report_no": "2508",
+    "date": "2026-12-10",
+    "trend": "uncertain",
+    "trend_score": 0,
+    "trend_label": "Trend Uncertain",
+    "dd_sp500": null,
+    "dd_nasdaq": null,
+    "put_call": 0.92,
+    "equity_low": 20,
+    "equity_high": 40,
+    "note": "12/10。12/10と12/11の投稿は都合により休止と告知(実際は緊急投稿REPORTS-2512あり)。"
+  },
+  {
+    "report_no": "2511",
+    "date": "2026-12-11",
+    "trend": "correction",
+    "trend_score": 1,
+    "trend_label": "Market in Correction",
+    "dd_sp500": null,
+    "dd_nasdaq": null,
+    "put_call": 0.99,
+    "equity_low": 0,
+    "equity_high": 20,
+    "note": "12/11、トレンドがTrend uncertainからMarket in correction(下落調整相場=絶対に買うな)へ格下げ。推奨は現物株20-40%から0-20%へ。接近銘柄が15から6へ激減。前夜(12/10)のNYSEは急落(SPY約-2.9%、QQQ約-3.2%)。"
+  },
+  {
+    "report_no": "2515",
+    "date": "2026-12-12",
+    "trend": "correction",
+    "trend_score": 1,
+    "trend_label": "Market in Correction",
+    "dd_sp500": null,
+    "dd_nasdaq": null,
+    "put_call": 0.83,
+    "equity_low": 0,
+    "equity_high": 20,
+    "note": "12/12、Market in correction継続・推奨0-20%。Put/Callは0.99から0.83へ改善。突破2銘柄・接近12銘柄(前日の6から回復)。12/11米国市場はS&P500+0.28%・ナスダック総合+1.09%の小幅反発。なお12/11(JST)に『毎週末の綺麗なチャートを鑑賞する会とBig cap 15 clubは相場回復まで休止』と告知。"
   }
 ]

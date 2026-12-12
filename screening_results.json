@@ -1,6 +1,6 @@
 {
   "market": {
-    "status": "caution",
+    "status": "bearish",
     "spyPrice": 705.29,
     "spyDate": "2026-12-11",
     "spyChange": 0.25,
@@ -48,6 +48,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +5009.0% 売上 +28.2% RS=88 52wH-14.7% OM=10.0% ROE=77.1%",
@@ -96,6 +97,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +1978.5% 売上 +25.3% RS=96 52wH-7.8% OM=6.4% ROE=4.8%",
@@ -141,6 +143,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +902.3% 売上 +51.4% RS=93 52wH-10.4% OM=11.0% ROE=7.3%",
@@ -190,6 +193,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +301.1% 売上 +118.3% RS=97 52wH-5.1% OM=13.1% ROE=4.2%",
@@ -237,6 +241,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +275.7% 売上 +25.0% RS=87 52wH-5.6% OM=12.1% ROE=14.2%",
@@ -284,6 +289,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +275.3% 売上 +45.8% RS=91 52wH-4.5% OM=4.4% ROE=31.7%",
@@ -331,6 +337,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +179.1% 売上 +26.5% RS=97 52wH-3.6% OM=8.3% ROE=9.4%",
@@ -379,6 +386,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +118.4% 売上 +132.9% RS=77 52wH-4.7% OM=6.6% ROE=3.9%",
@@ -426,6 +434,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +112.5% 売上 +33.3% RS=84 52wH-12.0% OM=14.3% ROE=534.4%",
@@ -475,6 +484,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +97.4% 売上 +46.3% RS=89 52wH-14.2% OM=42.4% ROE=57.0%",
@@ -522,6 +532,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +92.2% 売上 +59.1% RS=73 52wH-6.9% OM=14.5% ROE=9.9%",
@@ -570,6 +581,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +82.9% 売上 +58.5% RS=79 52wH-12.8% OM=43.8% ROE=33.5%",
@@ -619,6 +631,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +79.3% 売上 +26.4% RS=95 52wH-10.3% OM=3.5% ROE=15.5%",
@@ -667,6 +680,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +79.3% 売上 +84.8% RS=75 52wH-14.9% OM=63.1% ROE=15.0%",
@@ -715,6 +729,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +55.0% 売上 +41.9% RS=76 52wH-3.9% OM=10.3% ROE=45.1%",
@@ -763,6 +778,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +44.3% 売上 +39.2% RS=97 52wH-8.6% OM=4.9% ROE=2.4%",
@@ -811,6 +827,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +41.4% 売上 +38.4% RS=77 52wH-2.7% OM=7.2% ROE=3.9%",
@@ -859,6 +876,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +33.5% 売上 +36.3% RS=94 52wH-2.5% OM=30.4% ROE=14.9%",
@@ -906,6 +924,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +27.0% 売上 +58.0% RS=87 52wH-6.2% OM=23.8% ROE=23.3%",
@@ -954,6 +973,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +26.9% 売上 +31.6% RS=71 52wH-4.4% OM=18.4% ROE=2.5%",
@@ -1002,6 +1022,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +2993.0% 売上 +1.9% RS=91 52wH-4.1% OM=9.7% ROE=4.9%",
@@ -1049,6 +1070,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +2167.7% 売上 +10.3% RS=80 52wH-4.0% OM=36.6% ROE=None%",
@@ -1094,6 +1116,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +1361.9% 売上 -1.0% RS=90 52wH-6.5% OM=7.5% ROE=-2.3%",
@@ -1142,6 +1165,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +665.1% 売上 +21.5% RS=92 52wH-9.5% OM=13.0% ROE=35.9%",
@@ -1189,6 +1213,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +423.7% 売上 +9.7% RS=98 52wH-4.7% OM=3.8% ROE=1.5%",
@@ -1237,6 +1262,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +308.8% 売上 +3.8% RS=75 52wH-1.3% OM=32.0% ROE=None%",
@@ -1285,6 +1311,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +273.1% 売上 -2.0% RS=75 52wH-1.6% OM=15.0% ROE=60.2%",
@@ -1332,6 +1359,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +264.0% 売上 +26.1% RS=53 52wH-11.9% OM=37.8% ROE=32.3%",
@@ -1381,6 +1409,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +227.5% 売上 +22.7% RS=87 52wH-7.0% OM=13.5% ROE=21.4%",
@@ -1428,6 +1457,7 @@
       "smart_excl": [],
       "excluded": false,
       "canslim_excl": [
+        "除外②市場Correction",
         "除外③売抜け日6回超"
       ],
       "comment": "EPS +213.6% 売上 +7.8% RS=74 52wH-7.3% OM=19.6% ROE=10.6%",
@@ -1455,9 +1485,10 @@
     "aPool": 120,
     "excluded": 2,
     "marketExcl": [
+      "除外②市場Correction",
       "除外③売抜け日6回超"
     ],
-    "marketNote": "market=caution, DD=9（REDFORD確認で更新）",
+    "marketNote": "market=bearish, DD=9（REDFORD REPORTS-2515 12/12確認: Market in correction・推奨現物0-20%）",
     "checkerRun": "2026-12-11T23:29:28.952758+00:00",
     "checkerStats": {
       "verified": 10,
