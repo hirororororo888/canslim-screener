@@ -38,11 +38,11 @@ python update_html.py
 python -m http.server 5174 --directory . --bind 0.0.0.0
 ```
 
-## クラウド自動スクリーニング（お試し: 2026-12-08〜12-19）
-- Claudeの定期タスクが火〜土の朝8:00(JST)に実行し、screening_results.json と index.html を main へ保存して日本語で通知する
+## クラウド自動スクリーニング（お試し2026-12-08〜12-19を経て継続中）
+- Claudeの定期タスク（trig_01LMWVBJtamqpXh7tNSC3QH6「自動スクリーニング（火〜土8時）」）が火〜土の朝8:00(JST)に実行し、screening_results.json と index.html を main へ保存して日本語で通知する
 - REDFORD/Minerviniのポスト取得と市場判定(status・売り抜け日)の更新は手動のまま
 - 取得銘柄が1200未満・SPY価格不足・Checker不足のときは保存しない
-- **12/19に失敗回数と利用枠を確認し、継続/週1回/停止を決める**（12/20以降はスクリーニングを実行しない設定）
+- **2026-12-19にお試し期間の結果（失敗なし・5回成功）を確認し、継続を決定。トライアル用トリガー(trig_019s5P8wCUBKjJ9XZoZzFPTf)は無効化し、トライアル終了判定なしの上記トリガーに切替済み**
 - **手動で実行・編集する前に必ず `git pull`**（クラウド側の保存と食い違わないように）
 
 ## CANSLIM条件
